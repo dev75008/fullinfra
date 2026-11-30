@@ -1,6 +1,22 @@
 // Références Microsoft Learn récupérées via le lecteur Jina de la procédure Agent Reach.
 // Traçabilité des captures : docs/learn-sources-audit.json.
 export const learnSources = {
+  "m365-mail-migration": {
+    "url": "https://learn.microsoft.com/fr-fr/exchange/mailbox-migration/mailbox-migration",
+    "title": "Méthodes de migration des comptes de messagerie vers Microsoft 365"
+  },
+  "m365-hybrid-deployment": {
+    "url": "https://learn.microsoft.com/fr-fr/exchange/hybrid-deployment/hybrid-deployment",
+    "title": "Procédures de déploiement hybride Exchange"
+  },
+  "m365-auth-methods": {
+    "url": "https://learn.microsoft.com/fr-fr/entra/identity/authentication/concept-authentication-methods",
+    "title": "Vue d’ensemble de l’authentification Microsoft Entra"
+  },
+  "m365-conditional-access": {
+    "url": "https://learn.microsoft.com/fr-fr/entra/identity/conditional-access/overview",
+    "title": "Accès conditionnel Microsoft Entra"
+  },
   "az-policy-effects": {
     "url": "https://learn.microsoft.com/fr-fr/azure/governance/policy/concepts/effects",
     "title": "Concepts de base de l’effet des définitions d’Azure Policy"

@@ -86,4 +86,6 @@ export const articleReferences = {
   'hyper-v-migration-replica':['hv-live-migration','hv-replica'],
   'azure-policy-effets':['az-policy-effects','az-policy-assignment','policy'],
   'azure-monitor-dcr-alertes':['az-monitor-dcr','az-monitor-alerts','monitor'],
+  'migration-messagerie-methode':['m365-mail-migration','m365-hybrid-deployment'],
+  'acces-conditionnel-signaux':['m365-conditional-access','m365-auth-methods'],
 };

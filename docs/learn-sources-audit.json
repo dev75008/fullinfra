@@ -1778,6 +1778,58 @@
       "sha256": "4269f5cb3e98dfaae32b3ff11770a8631d7b485e422dad985697df21064c9288",
       "method": "HTTPS GET (text/html), UTF-8 body",
       "cacheFile": "az-monitor-alerts.html"
+    },
+    {
+      "id": "m365-mail-migration",
+      "url": "https://learn.microsoft.com/fr-fr/exchange/mailbox-migration/mailbox-migration",
+      "title": "Méthodes de migration des comptes de messagerie vers Microsoft 365",
+      "pageTitle": "Méthodes de migration de plusieurs comptes de messagerie vers Microsoft 365 ou Office 365 | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:57:37.611Z",
+      "bytes": 49304,
+      "sha256": "c99733b5d7eeb9328f13615b920792280c1675dcc91dd90bc6f3b6dddea2aadf",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "m365-mail-migration.html"
+    },
+    {
+      "id": "m365-hybrid-deployment",
+      "url": "https://learn.microsoft.com/fr-fr/exchange/hybrid-deployment/hybrid-deployment",
+      "title": "Procédures de déploiement hybride Exchange",
+      "pageTitle": "Procédures de déploiement hybride | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:57:37.705Z",
+      "bytes": 38895,
+      "sha256": "5d34bacfc6301a36d531f90f38d404bd7caf3f0c1b2d03b67f688bfa5d128d2c",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "m365-hybrid-deployment.html"
+    },
+    {
+      "id": "m365-auth-methods",
+      "url": "https://learn.microsoft.com/fr-fr/entra/identity/authentication/concept-authentication-methods",
+      "title": "Vue d’ensemble de l’authentification Microsoft Entra",
+      "pageTitle": "Vue d’ensemble de l’authentification Microsoft Entra - Microsoft Entra ID | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:57:37.799Z",
+      "bytes": 58691,
+      "sha256": "1717c5c71820a025e650dac8c513aeef1dfb7105578ba8bf28c45c88105d7316",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "m365-auth-methods.html"
+    },
+    {
+      "id": "m365-conditional-access",
+      "url": "https://learn.microsoft.com/fr-fr/entra/identity/conditional-access/overview",
+      "title": "Accès conditionnel Microsoft Entra",
+      "pageTitle": "Accès conditionnel Microsoft Entra : moteur de stratégie Confiance nulle - Microsoft Entra ID | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:57:37.862Z",
+      "bytes": 59748,
+      "sha256": "d6be146227187575ede64b425057bfaa9ff86a5f85191ca03308405f8c6a7246",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "m365-conditional-access.html"
     }
   ]
 }

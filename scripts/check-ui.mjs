@@ -63,7 +63,7 @@ try {
   }
   await click(document.querySelector('.header-cta'));
   assert.match(document.title,/Tous les guides/,'Catalogue title must describe the page');
-  assert.equal(document.querySelectorAll('.article-card').length,20);
+  assert.equal(document.querySelectorAll('.article-card').length,22);
   assert.ok(document.querySelector('a[href="/azure/microsoft-foundry-agents-ia"]'),'Le guide Foundry doit être accessible dans le catalogue');
   await click(document.querySelectorAll('.filter-tabs button')[1]);
   assert.equal(document.querySelectorAll('.article-card').length,4);
@@ -74,7 +74,7 @@ try {
   });
   assert.equal(document.querySelectorAll('.article-card').length,0,'Search must filter displayed content');
   await click(document.querySelector('.empty-state button'));
-  assert.equal(document.querySelectorAll('.article-card').length,20,'Reset must clear search and category');
+  assert.equal(document.querySelectorAll('.article-card').length,22,'Reset must clear search and category');
   await click(document.querySelector('.article-card'));
   assert.ok(document.querySelector('.prose'));
   assert.ok(!document.title.includes('introuvable'));
@@ -98,7 +98,7 @@ try {
     await click(document.querySelector(`.site-header nav a[href="/${slug}"]`));
     assert.equal(document.querySelectorAll('.communication-map').length,0);
     assert.equal(document.querySelectorAll('.map-branch').length,12);
-    assert.equal(document.querySelectorAll('.article-card').length,slug === 'azure' ? 5 : (slug === 'windows-server' || slug === 'virtualisation') ? 4 : 2);
+    assert.equal(document.querySelectorAll('.article-card').length,slug === 'azure' ? 5 : (slug === 'windows-server' || slug === 'virtualisation') ? 4 : slug === 'microsoft-365' ? 4 : 2);
     assert.equal(document.querySelectorAll('.technology-heading > [data-icon]').length,slug === 'azure' ? 50 : 48);
     const ids=[...document.querySelectorAll('[id]')].map(element => element.id);
     assert.equal(new Set(ids).size,ids.length,'DOM IDs must stay unique after navigation');
@@ -115,7 +115,7 @@ try {
   await click(document.querySelector('.m365-network-map>summary'));
   assert.equal(document.querySelectorAll('.m365-topic-grid details').length,12);
   for (const link of document.querySelectorAll('.section-navigation a')) assert.ok(document.getElementById(link.hash.slice(1)));
-  assert.equal(document.querySelectorAll('.article-card').length,2);
+  assert.equal(document.querySelectorAll('.article-card').length,4);
   assert.equal(document.querySelectorAll('.communication-map').length,1);
   assert.equal(document.querySelectorAll('.communication-node').length,13);
   assert.equal(document.querySelectorAll('.communication-flow').length,24);
@@ -166,7 +166,7 @@ try {
   await searchFor('guide-inexistant-xyz');
   await click(document.querySelector('.empty-state button'));
   assert.equal(document.querySelector('#guide-search').value,'');
-  assert.equal(document.querySelectorAll('.article-card').length,20);
+  assert.equal(document.querySelectorAll('.article-card').length,22);
   await searchFor('Foundry');
   assert.equal(document.querySelectorAll('.article-card').length,1,'Foundry doit être trouvable par la recherche du catalogue');
   await click(document.querySelector('.article-card'));
