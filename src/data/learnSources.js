@@ -1,6 +1,22 @@
 // Références Microsoft Learn récupérées via le lecteur Jina de la procédure Agent Reach.
 // Traçabilité des captures : docs/learn-sources-audit.json.
 export const learnSources = {
+  "kerberos-spn": {
+    "url": "https://learn.microsoft.com/fr-fr/windows/win32/ad/service-principal-names",
+    "title": "Noms des principaux de service (SPN)"
+  },
+  "w32time": {
+    "url": "https://learn.microsoft.com/fr-fr/windows-server/networking/windows-time-service/how-the-windows-time-service-works",
+    "title": "Fonctionnement du service de temps Windows"
+  },
+  "kerberos-delegation": {
+    "url": "https://learn.microsoft.com/fr-fr/windows-server/security/kerberos/kerberos-constrained-delegation-overview",
+    "title": "Vue d’ensemble de la délégation Kerberos contrainte dans Windows Server"
+  },
+  "gpo-processing": {
+    "url": "https://learn.microsoft.com/fr-fr/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing",
+    "title": "Traitement des stratégies de groupe pour Windows"
+  },
 "foundry":{"url": "https://learn.microsoft.com/fr-fr/azure/foundry/what-is-foundry", "title": "Qu’est-ce que Microsoft Foundry ?"},
 "foundry-agents":{"url": "https://learn.microsoft.com/fr-fr/azure/foundry/agents/overview", "title": "Agents de Microsoft Foundry"},
 "foundry-setup":{"url": "https://learn.microsoft.com/fr-fr/azure/foundry/agents/environment-setup", "title": "Configurer un environnement Foundry"},

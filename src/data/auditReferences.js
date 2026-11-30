@@ -80,4 +80,6 @@ export const articleReferences = {
   'powershell-inventaire':['ps-cim','ps-errors','export-csv'],
   'vmware-snapshots':['vmware-snapshots'],
   'azure-gouvernance':['resource-groups','tags','budgets'],
+  'kerberos-tickets-spn':['kerberos','kerberos-spn','w32time','kerberos-delegation'],
+  'gpo-ordre-filtrage':['gpo','gpo-processing'],
 };

@@ -1642,6 +1642,58 @@
       "bytes": 15965,
       "sha256": "6d2552604e0623dcc843b2bd8c2afb8a4248511d60ce1b579ede5ea5cf1bde8e",
       "cacheFile": "ai-search.md"
+    },
+    {
+      "id": "kerberos-spn",
+      "url": "https://learn.microsoft.com/fr-fr/windows/win32/ad/service-principal-names",
+      "title": "Noms des principaux de service (SPN)",
+      "pageTitle": "Noms des principaux du service - Win32 apps | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:51:11.817Z",
+      "bytes": 50133,
+      "sha256": "57f7ceac793abcf8d64457fdd52487c7d198b6ac65d01e6a55fdb0daf12f01ee",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "kerberos-spn.html"
+    },
+    {
+      "id": "w32time",
+      "url": "https://learn.microsoft.com/fr-fr/windows-server/networking/windows-time-service/how-the-windows-time-service-works",
+      "title": "Fonctionnement du service de temps Windows",
+      "pageTitle": "Fonctionnement du service de temps Windows | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:51:11.848Z",
+      "bytes": 84745,
+      "sha256": "666bfa8225b65560179647363fec66a0524468f65e1d5c480ff9bf95633f050f",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "w32time.html"
+    },
+    {
+      "id": "kerberos-delegation",
+      "url": "https://learn.microsoft.com/fr-fr/windows-server/security/kerberos/kerberos-constrained-delegation-overview",
+      "title": "Vue d’ensemble de la délégation Kerberos contrainte dans Windows Server",
+      "pageTitle": "Vue d’ensemble de la délégation Kerberos contrainte dans Windows Server | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:51:11.873Z",
+      "bytes": 56243,
+      "sha256": "e1934f0231c052793d69c35975a0735473097f5a4d6db154730b806bd1c63b86",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "kerberos-delegation.html"
+    },
+    {
+      "id": "gpo-processing",
+      "url": "https://learn.microsoft.com/fr-fr/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing",
+      "title": "Traitement des stratégies de groupe pour Windows",
+      "pageTitle": "Traitement des stratégies de groupe pour Windows | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:51:11.897Z",
+      "bytes": 67352,
+      "sha256": "80857f312ecfd98c9720d601001216e7951aa7baf152ee63f8f56e40dd6862b0",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "gpo-processing.html"
     }
   ]
 }

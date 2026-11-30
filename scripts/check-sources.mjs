@@ -118,6 +118,6 @@ try {
   }
   assert.equal(technologyCount,146);
   assert.equal(flowCount,87);
-  assert.equal(articles.length,14);
+  assert.equal(articles.length,16);
   console.log(`OK sources : ${technologyCount} technologies, ${flowCount} relations, ${articles.length} articles ; ${usedIds.size} références traçables ; 12 thèmes réseau, sous-réseaux et CIDR vérifiés ; Microsoft 365 et VMware validés.`);
 } finally { await server.close(); }
