@@ -1,6 +1,18 @@
 // Références Microsoft Learn récupérées via le lecteur Jina de la procédure Agent Reach.
 // Traçabilité des captures : docs/learn-sources-audit.json.
 export const learnSources = {
+  "gpo-gpresult": {
+    "url": "https://learn.microsoft.com/fr-fr/windows-server/administration/windows-commands/gpresult",
+    "title": "gpresult : résultat des stratégies de groupe"
+  },
+  "gpo-gpupdate": {
+    "url": "https://learn.microsoft.com/fr-fr/windows-server/administration/windows-commands/gpupdate",
+    "title": "gpupdate : actualisation des stratégies de groupe"
+  },
+  "m365-ca-licence": {
+    "url": "https://learn.microsoft.com/fr-fr/entra/identity/conditional-access/plan-conditional-access",
+    "title": "Planifier un déploiement de l’accès conditionnel"
+  },
   "devops-windows-agent": {
     "url": "https://learn.microsoft.com/fr-fr/azure/devops/pipelines/agents/windows-agent",
     "title": "Déployer un agent Azure Pipelines sur Windows"

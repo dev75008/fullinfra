@@ -1843,6 +1843,58 @@
       "sha256": "791155209f853f5f549714eea34c50d27f9668b547e59c6e583dc83e37ec9187",
       "method": "HTTPS GET (text/html), UTF-8 body",
       "cacheFile": "devops-windows-agent.html"
+    },
+    {
+      "id": "gpo-gpresult",
+      "url": "https://learn.microsoft.com/fr-fr/windows-server/administration/windows-commands/gpresult",
+      "title": "gpresult : résultat des stratégies de groupe",
+      "pageTitle": "gpresult | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T23:27:10.798Z",
+      "bytes": 52749,
+      "sha256": "c2ccbdf985e227e56bbba1059a56f20ccc349166e478166b23864abfd9affd91",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "gpo-gpresult.html"
+    },
+    {
+      "id": "gpo-gpupdate",
+      "url": "https://learn.microsoft.com/fr-fr/windows-server/administration/windows-commands/gpupdate",
+      "title": "gpupdate : actualisation des stratégies de groupe",
+      "pageTitle": "gpupdate | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T23:27:10.858Z",
+      "bytes": 50336,
+      "sha256": "7243e9cff4af143bc63dcbf264baf3ce4f974b5bfb76e8a356ad95519d3b1a38",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "gpo-gpupdate.html"
+    },
+    {
+      "id": "m365-entra-licensing",
+      "url": "https://learn.microsoft.com/fr-fr/entra/fundamentals/licensing",
+      "title": "Gestion des licences Microsoft Entra",
+      "pageTitle": "Gestion des licences Microsoft Entra - Microsoft Entra | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T23:27:10.899Z",
+      "bytes": 131079,
+      "sha256": "65c14be9a5dcba57bea2dd76c9fc8c48fcfbab7588ae873ff32104f2bd288f01",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "m365-entra-licensing.html"
+    },
+    {
+      "id": "m365-ca-licence",
+      "url": "https://learn.microsoft.com/fr-fr/entra/identity/conditional-access/plan-conditional-access",
+      "title": "Planifier un déploiement de l’accès conditionnel",
+      "pageTitle": "Planifier votre déploiement de Accès conditionnel Microsoft Entra - Microsoft Entra ID | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T23:27:44.939Z",
+      "bytes": 88235,
+      "sha256": "04046c13bdf24867bc364c88cee4b7c0e62436aee0adf261953071f78d924d74",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "m365-ca-licence.html"
     }
   ]
 }

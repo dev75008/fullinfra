@@ -93,6 +93,19 @@
       "sha256": "13fdb611f4c7c3a4db7713388df75204e982a7b88f299c99f7099f7b43d67a24",
       "method": "HTTPS GET (text/html), UTF-8 body",
       "cacheFile": "backup-azure-vault.html"
+    },
+    {
+      "id": "veeam-321-rule",
+      "url": "https://www.veeam.com/fr/blog/321-backup-rule.html",
+      "title": "La règle du 3-2-1 de la sauvegarde expliquée (Veeam)",
+      "pageTitle": "La règle du 3-2-1 de la sauvegarde expliquée : Ai-je besoin d’un ?",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T23:27:11.991Z",
+      "bytes": 321489,
+      "sha256": "173001fa7109604eaa8884f44de10e83bdbd3c25b42c0cc3fb8ef91cf92b6579",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "veeam-321-rule.html"
     }
   ]
 }

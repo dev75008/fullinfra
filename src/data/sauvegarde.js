@@ -7,6 +7,7 @@ export const sauvegardeSources = {
   'veeam-backup-job': { title:'Créer des tâches de sauvegarde (Veeam)', url:'https://helpcenter.veeam.com/docs/backup/vsphere/backup_job.html' },
   'backup-azure-overview': { title:'Qu’est-ce que Sauvegarde Azure ?', url:'https://learn.microsoft.com/fr-fr/azure/backup/backup-overview' },
   'backup-azure-vault': { title:'Présentation des coffres de Sauvegarde Azure', url:'https://learn.microsoft.com/fr-fr/azure/backup/backup-vault-overview' },
+  'veeam-321-rule': { title:'La règle du 3-2-1 de la sauvegarde expliquée (Veeam)', url:'https://www.veeam.com/fr/blog/321-backup-rule.html' },
 };
 
 export const sauvegardeTopics = [

@@ -53,7 +53,7 @@ try {
       const url=new URL(source.url);
       if (devopsClassicSources[id]) assert.ok(['docs.github.com','docs.gitlab.com','www.jenkins.io','docs.docker.com','kubernetes.io','developer.hashicorp.com','docs.ansible.com','prometheus.io','grafana.com'].includes(url.hostname));
       else if (broadcomSources[id]) assert.ok(['www.broadcom.com','knowledge.broadcom.com'].includes(url.hostname));
-      else if (sauvegardeSources[id]) assert.ok(['helpcenter.veeam.com','learn.microsoft.com'].includes(url.hostname));
+      else if (sauvegardeSources[id]) assert.ok(['helpcenter.veeam.com','www.veeam.com','learn.microsoft.com'].includes(url.hostname));
       else { assert.equal(url.hostname,'learn.microsoft.com'); assert.ok(url.pathname.startsWith('/fr-fr/')); }
       assert.ok(evidenceById[id]?.ok,`Source retrieval failed: ${id}`);
       assert.equal(source.url,evidenceById[id].url);
@@ -121,7 +121,7 @@ try {
       const href=value.replaceAll('&amp;','&');
       const host=new URL(href).hostname;
       const isClassicSource=Object.values(devopsClassicSources).some(source=>source.url===href);
-      assert.ok(host === 'learn.microsoft.com' || (path.startsWith('/virtualisation') && ['www.broadcom.com','knowledge.broadcom.com'].includes(host)) || ((path.startsWith('/devops-classique') || path==='/' || path==='/guides') && isClassicSource) || (path.startsWith('/sauvegarde') && host==='helpcenter.veeam.com'),`External technical source on ${path}`);
+      assert.ok(host === 'learn.microsoft.com' || (path.startsWith('/virtualisation') && ['www.broadcom.com','knowledge.broadcom.com'].includes(host)) || ((path.startsWith('/devops-classique') || path==='/' || path==='/guides') && isClassicSource) || (path.startsWith('/sauvegarde') && ['helpcenter.veeam.com','www.veeam.com'].includes(host)),`External technical source on ${path}`);
       assert.ok(collectedUrls.has(href),`Displayed reference was not retrieved: ${href}`);
     }
   }
