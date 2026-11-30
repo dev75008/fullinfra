@@ -114,6 +114,32 @@
       "status": 200,
       "method": "direct official HTTPS retrieval",
       "sha256": "2f65210d1785525b628eeb981a155f8b86241ed461a1f99818e2531d96f9fa0c"
+    },
+    {
+      "id": "classic-github-flow",
+      "url": "https://docs.github.com/fr/get-started/using-github/github-flow",
+      "title": "GitHub Flow : branches et demandes de fusion",
+      "pageTitle": "GitHub Flow : branches et demandes de fusion",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:59:01.766Z",
+      "bytes": 210886,
+      "sha256": "de87d8006087ca342166ac7c88a3c97ca2f7f8633fa37620494189aa3365ab2d",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "classic-github-flow.html"
+    },
+    {
+      "id": "classic-pull-requests",
+      "url": "https://docs.github.com/fr/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests",
+      "title": "À propos des demandes de fusion",
+      "pageTitle": "À propos des demandes de fusion",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:59:02.184Z",
+      "bytes": 163614,
+      "sha256": "bba2784689ab4b395753ecdd84029604a8ec0ef6016d8ee102b6770dac934f48",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "classic-pull-requests.html"
     }
   ]
 }

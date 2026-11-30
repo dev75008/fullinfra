@@ -1,6 +1,10 @@
 // Références Microsoft Learn récupérées via le lecteur Jina de la procédure Agent Reach.
 // Traçabilité des captures : docs/learn-sources-audit.json.
 export const learnSources = {
+  "devops-windows-agent": {
+    "url": "https://learn.microsoft.com/fr-fr/azure/devops/pipelines/agents/windows-agent",
+    "title": "Déployer un agent Azure Pipelines sur Windows"
+  },
   "m365-mail-migration": {
     "url": "https://learn.microsoft.com/fr-fr/exchange/mailbox-migration/mailbox-migration",
     "title": "Méthodes de migration des comptes de messagerie vers Microsoft 365"

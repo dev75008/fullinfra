@@ -63,7 +63,7 @@ try {
   }
   await click(document.querySelector('.header-cta'));
   assert.match(document.title,/Tous les guides/,'Catalogue title must describe the page');
-  assert.equal(document.querySelectorAll('.article-card').length,22);
+  assert.equal(document.querySelectorAll('.article-card').length,24);
   assert.ok(document.querySelector('a[href="/azure/microsoft-foundry-agents-ia"]'),'Le guide Foundry doit être accessible dans le catalogue');
   await click(document.querySelectorAll('.filter-tabs button')[1]);
   assert.equal(document.querySelectorAll('.article-card').length,4);
@@ -74,7 +74,7 @@ try {
   });
   assert.equal(document.querySelectorAll('.article-card').length,0,'Search must filter displayed content');
   await click(document.querySelector('.empty-state button'));
-  assert.equal(document.querySelectorAll('.article-card').length,22,'Reset must clear search and category');
+  assert.equal(document.querySelectorAll('.article-card').length,24,'Reset must clear search and category');
   await click(document.querySelector('.article-card'));
   assert.ok(document.querySelector('.prose'));
   assert.ok(!document.title.includes('introuvable'));
@@ -166,7 +166,7 @@ try {
   await searchFor('guide-inexistant-xyz');
   await click(document.querySelector('.empty-state button'));
   assert.equal(document.querySelector('#guide-search').value,'');
-  assert.equal(document.querySelectorAll('.article-card').length,22);
+  assert.equal(document.querySelectorAll('.article-card').length,24);
   await searchFor('Foundry');
   assert.equal(document.querySelectorAll('.article-card').length,1,'Foundry doit être trouvable par la recherche du catalogue');
   await click(document.querySelector('.article-card'));
@@ -182,7 +182,7 @@ try {
   assert.equal(document.querySelectorAll('.devops-details article').length,12);
   assert.equal(document.querySelectorAll('.devops-example').length,12);
   assert.equal(document.querySelectorAll('#devops-pipeline tbody tr').length,8);
-  assert.equal(document.querySelectorAll('.article-card').length,3);
+  assert.equal(document.querySelectorAll('.article-card').length,4);
   assert.equal(document.querySelector('.m365-architecture-image').parentElement.tagName,'FIGURE');
   assert.equal(document.querySelector('.dependency-toolbar'),null);
   for(const type of ['click','dblclick']) assert.equal(document.querySelector('.m365-architecture-image').dispatchEvent(new MouseEvent(type,{bubbles:true,cancelable:true})),false);
@@ -198,7 +198,7 @@ try {
   assert.equal(document.querySelectorAll('.classic-cycle-details > li').length,8);
   assert.equal(document.querySelectorAll('.classic-example-steps > li').length,6);
   assert.equal(document.querySelectorAll('#classique-metiers tbody tr').length,5);
-  assert.equal(document.querySelectorAll('.article-card').length,2);
+  assert.equal(document.querySelectorAll('.article-card').length,3);
   const classicImage=document.querySelector('.classic-infographic img');
   assert.equal(classicImage.getAttribute('width'),'2400');
   assert.equal(classicImage.getAttribute('height'),'1800');
@@ -207,7 +207,7 @@ try {
   assert.ok(!document.querySelector('.devops-classic a[href*="azure"]'));
   for(const link of document.querySelectorAll('.section-navigation a')) assert.ok(document.getElementById(link.hash.slice(1)));
   for(const link of document.querySelectorAll('.devops-classic .learn-source-links a')) assert.ok(link.href.startsWith('https://'));
-  await click(document.querySelector('.article-card'));
+  await click(document.querySelector('a.article-card[href*="pipeline-independant-du-cloud"]'));
   assert.ok(document.querySelector('.prose a[href*="docs.gitlab.com"]'));
   assert.equal(document.querySelector('link[rel="canonical"]').href,'https://fullinfra.duckdns.org/devops-classique/pipeline-independant-du-cloud/');
   console.log('OK DevOps classique : cinq piliers, huit outils, cycle, cas pratique, métiers, image sans lien et guides sourcés.');

@@ -1830,6 +1830,19 @@
       "sha256": "d6be146227187575ede64b425057bfaa9ff86a5f85191ca03308405f8c6a7246",
       "method": "HTTPS GET (text/html), UTF-8 body",
       "cacheFile": "m365-conditional-access.html"
+    },
+    {
+      "id": "devops-windows-agent",
+      "url": "https://learn.microsoft.com/fr-fr/azure/devops/pipelines/agents/windows-agent",
+      "title": "Déployer un agent Azure Pipelines sur Windows",
+      "pageTitle": "Déployer un agent Azure Pipelines sur Windows - Azure Pipelines | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:58:57.188Z",
+      "bytes": 118180,
+      "sha256": "791155209f853f5f549714eea34c50d27f9668b547e59c6e583dc83e37ec9187",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "devops-windows-agent.html"
     }
   ]
 }

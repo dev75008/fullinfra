@@ -88,4 +88,5 @@ export const articleReferences = {
   'azure-monitor-dcr-alertes':['az-monitor-dcr','az-monitor-alerts','monitor'],
   'migration-messagerie-methode':['m365-mail-migration','m365-hybrid-deployment'],
   'acces-conditionnel-signaux':['m365-conditional-access','m365-auth-methods'],
+  'agents-azure-pipelines':['devops-agents','devops-windows-agent'],
 };

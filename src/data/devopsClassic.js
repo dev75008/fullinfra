@@ -12,6 +12,8 @@ export const devopsClassicSources = {
   'classic-winrm': { title:'Ansible : connexions WinRM', url:'https://docs.ansible.com/projects/ansible/latest/os_guide/windows_winrm.html' },
   'classic-prometheus': { title:'Prometheus : collecte de métriques et alertes', url:'https://prometheus.io/docs/introduction/overview/' },
   'classic-grafana': { title:'Grafana : exploration et visualisation des données', url:'https://grafana.com/docs/grafana/latest/introduction/' },
+  'classic-github-flow': { title:'GitHub Flow : branches et demandes de fusion', url:'https://docs.github.com/fr/get-started/using-github/github-flow' },
+  'classic-pull-requests': { title:'À propos des demandes de fusion', url:'https://docs.github.com/fr/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests' },
 };
 
 export const classicCycle = [
@@ -87,6 +89,13 @@ export const classicResponsibilities = [
 ];
 
 export const classicGuides = [
+  {slug:'github-flow-branche-revue',category:'devops-classique',title:'GitHub Flow : branche courte, revue, fusion',excerpt:'Un workflow léger fondé sur les branches : pourquoi il tient, et ce qu’il exige de la revue et des contrôles.',topic:'Collaboration',level:'Fondamentaux',date:'2026-11-30',sourceIds:['classic-github-flow','classic-pull-requests'],sections:[
+    ['Le principe', 'GitHub Flow est un workflow léger fondé sur des branches. La branche crée un espace de travail qui n’affecte pas la branche par défaut, et qui donne aux collaborateurs la possibilité de relire le travail en cours. Un nom court et descriptif suffit : increase-test-timeout ou add-code-of-conduct.'],
+    ['Un commit, une modification', 'Les modifications restent dans la branche tant que la fusion n’a pas eu lieu, ce qui laisse la possibilité de revenir en arrière ou de pousser une correction. Chaque commit devrait contenir une modification isolée et complète : un renommage dans un commit, les tests dans un autre, pour pouvoir revenir sur l’un sans perdre l’autre.'],
+    ['Une branche par sujet', 'Créez une branche distincte pour chaque ensemble de modifications non liées. Les relecteurs commentent plus facilement, l’historique reste compréhensible, et un ensemble de modifications en retard ne bloque pas les autres.'],
+    ['La demande de fusion comme point de contrôle', 'La demande de fusion sollicite l’avis des collaborateurs, avec un résumé des changements et le lien vers le problème traité ; un mot-clé de liaison ferme automatiquement le problème à la fusion. Certains dépôts exigent une revue favorable avant la fusion, et une demande peut être marquée en brouillon pour obtenir des retours précoces.'],
+    ['Contrôles et suite', 'Les vérifications configurées s’exécutent sur la demande de fusion et celles qui échouent y apparaissent : c’est le moment d’attraper l’erreur. Les commentaires de revue peuvent viser des lignes ou des fichiers, et de nouveaux commits mettent la demande à jour automatiquement. Après approbation, la fusion place les changements dans la branche par défaut ; les paramètres de protection des branches peuvent l’empêcher tant que des exigences ne sont pas satisfaites. Enfin, supprimez la branche fusionnée : l’historique des commits et des demandes reste disponible.'],
+  ]},
   {slug:'pipeline-independant-du-cloud',category:'devops-classique',title:'Construire un pipeline CI/CD indépendant du cloud',excerpt:'Du commit à la production : tests, artefact versionné, préproduction et contrôles de livraison.',topic:'CI/CD',level:'Guide pratique',date:'2026-10-26',sourceIds:['classic-gitlab','classic-github','classic-jenkins'],sections:[
     ['Définir la livraison attendue','Choisissez le paquet ou l’image à produire, les systèmes cibles et les tests nécessaires. GitLab CI/CD, GitHub Actions et Jenkins peuvent piloter ce travail : le choix dépend des dépôts, des compétences et de l’exploitation des agents.'],
     ['Isoler les accès des agents','Un runner doit accéder seulement aux services utiles à sa tâche. Séparez les contrôles des contributions non approuvées et les opérations disposant de droits de production. Ne placez pas de secret dans le dépôt.'],
