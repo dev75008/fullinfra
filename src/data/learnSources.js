@@ -1,6 +1,22 @@
 // Références Microsoft Learn récupérées via le lecteur Jina de la procédure Agent Reach.
 // Traçabilité des captures : docs/learn-sources-audit.json.
 export const learnSources = {
+  "az-policy-effects": {
+    "url": "https://learn.microsoft.com/fr-fr/azure/governance/policy/concepts/effects",
+    "title": "Concepts de base de l’effet des définitions d’Azure Policy"
+  },
+  "az-policy-assignment": {
+    "url": "https://learn.microsoft.com/fr-fr/azure/governance/policy/concepts/assignment-structure",
+    "title": "Structure d’attribution des stratégies Azure Policy"
+  },
+  "az-monitor-dcr": {
+    "url": "https://learn.microsoft.com/fr-fr/azure/azure-monitor/data-collection/data-collection-rule-overview",
+    "title": "Règles de collecte de données dans Azure Monitor"
+  },
+  "az-monitor-alerts": {
+    "url": "https://learn.microsoft.com/fr-fr/azure/azure-monitor/alerts/alerts-overview",
+    "title": "Vue d’ensemble des alertes Azure Monitor"
+  },
   "hv-dynamic-memory": {
     "url": "https://learn.microsoft.com/fr-fr/windows-server/virtualization/hyper-v/dynamic-memory",
     "title": "Mémoire dynamique pour les machines virtuelles Hyper-V"

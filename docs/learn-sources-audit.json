@@ -1726,6 +1726,58 @@
       "sha256": "accec51c1cbfb2d48287dcd1011789df62b223b0d50412ff9b6214bfb58d3621",
       "method": "HTTPS GET (text/html), UTF-8 body",
       "cacheFile": "hv-live-migration.html"
+    },
+    {
+      "id": "az-policy-effects",
+      "url": "https://learn.microsoft.com/fr-fr/azure/governance/policy/concepts/effects",
+      "title": "Concepts de base de l’effet des définitions d’Azure Policy",
+      "pageTitle": "Concepts de base de l’effet des définitions d’Azure Policy - Azure Policy | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:56:23.741Z",
+      "bytes": 55620,
+      "sha256": "766d84e7e92a2a77dfb55c3a48659d8d4b1fa881f1fa82a3241fab60b944ceb5",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "az-policy-effects.html"
+    },
+    {
+      "id": "az-policy-assignment",
+      "url": "https://learn.microsoft.com/fr-fr/azure/governance/policy/concepts/assignment-structure",
+      "title": "Structure d’attribution des stratégies Azure Policy",
+      "pageTitle": "Informations détaillées sur la structure d’attribution des stratégies - Azure Policy | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:56:23.782Z",
+      "bytes": 79746,
+      "sha256": "161daff776eec934877048acb2c2c4f2aab67721b04a83fb0260f6f966caf74e",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "az-policy-assignment.html"
+    },
+    {
+      "id": "az-monitor-dcr",
+      "url": "https://learn.microsoft.com/fr-fr/azure/azure-monitor/data-collection/data-collection-rule-overview",
+      "title": "Règles de collecte de données dans Azure Monitor",
+      "pageTitle": "Règles de collecte de données dans Azure Monitor - Azure Monitor | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:56:23.815Z",
+      "bytes": 72409,
+      "sha256": "b3a73ff2513f98d059652b68a5b447cf860448691984944eeda445783daa7e45",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "az-monitor-dcr.html"
+    },
+    {
+      "id": "az-monitor-alerts",
+      "url": "https://learn.microsoft.com/fr-fr/azure/azure-monitor/alerts/alerts-overview",
+      "title": "Vue d’ensemble des alertes Azure Monitor",
+      "pageTitle": "Vue d’ensemble des alertes Azure Monitor - Azure Monitor | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:56:23.847Z",
+      "bytes": 66688,
+      "sha256": "4269f5cb3e98dfaae32b3ff11770a8631d7b485e422dad985697df21064c9288",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "az-monitor-alerts.html"
     }
   ]
 }

@@ -84,4 +84,6 @@ export const articleReferences = {
   'gpo-ordre-filtrage':['gpo','gpo-processing'],
   'hyper-v-memoire-dynamique':['hv-dynamic-memory','hv-checkpoints'],
   'hyper-v-migration-replica':['hv-live-migration','hv-replica'],
+  'azure-policy-effets':['az-policy-effects','az-policy-assignment','policy'],
+  'azure-monitor-dcr-alertes':['az-monitor-dcr','az-monitor-alerts','monitor'],
 };
