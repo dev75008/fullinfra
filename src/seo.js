@@ -16,7 +16,7 @@ const categoryTitles = {
   'microsoft-365':'Microsoft 365 : identités, sécurité et collaboration',
   sauvegarde:'Sauvegarde : Veeam, sauvegarde immuable et restauration',
 };
-const images = {'devops-classique':'devops-classique-architecture-hd.png','windows-server':'windows-server-architecture-hd.png',virtualisation:'virtualisation-architecture-hd.png',azure:'azure-architecture-hd.png','microsoft-365':'microsoft365-architecture-hd.png','adressage-reseau':'adressage-reseau-architecture-hd.png',devops:'devops-architecture-hd.png'};
+const images = {'devops-classique':'devops-classique-architecture-hd.png','windows-server':'windows-server-architecture-hd.png',virtualisation:'virtualisation-architecture-hd.png',azure:'azure-architecture-hd.png','microsoft-365':'microsoft365-architecture-hd.png','adressage-reseau':'adressage-reseau-architecture-hd.png',devops:'devops-architecture-hd.png',sauvegarde:'sauvegarde-architecture-hd.png'};
 
 export function getPageMetadata(pathname) {
   const path = pathname.replace(/\/+$/,'') || '/';

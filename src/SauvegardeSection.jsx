@@ -2,11 +2,13 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import TechnologyIcon from './TechnologyIcon';
 import SourceLinks from './SourceLinks';
+import SauvegardeArchitecture from './SauvegardeArchitecture';
 import { sauvegardeTopics } from './data/sauvegarde';
 
 export default function SauvegardeSection() {
   const immuable = sauvegardeTopics.filter(topic => ['depot-renforce', 'immutabilite'].includes(topic.id));
   return <>
+    <SauvegardeArchitecture/>
     <section id="sauvegarde-details" className="addressing-details" aria-labelledby="sauvegarde-details-title">
       <h2 id="sauvegarde-details-title">Huit domaines, expliqués par points</h2>
       <div className="addressing-topic-grid">

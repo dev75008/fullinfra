@@ -213,6 +213,13 @@ try {
   console.log('OK DevOps classique : cinq piliers, huit outils, cycle, cas pratique, métiers, image sans lien et guides sourcés.');
   await click(document.querySelector('.site-header nav a[href="/sauvegarde"]'));
   assert.match(document.title,/Sauvegarde/);
+  const sauvegardeImage=document.querySelector('#sauvegarde-architecture img');
+  assert.ok(sauvegardeImage,'Infographie Sauvegarde attendue');
+  assert.equal(sauvegardeImage.getAttribute('width'),'2400');
+  assert.equal(sauvegardeImage.getAttribute('height'),'1800');
+  assert.equal(sauvegardeImage.closest('a,button,[role="button"]'),null);
+  assert.ok(document.querySelector('#sauvegarde-architecture .infographic-transcript'));
+  assert.ok(document.querySelector('.section-navigation a[href="#sauvegarde-architecture"]'));
   assert.equal(document.querySelectorAll('#sauvegarde-details article').length,8,'Huit domaines attendus');
   assert.equal(document.querySelectorAll('#sauvegarde-immutable article').length,2,'Deux fiches pour la sous-rubrique immuable');
   assert.ok(document.querySelector('#sauvegarde-immutable a[href="/sauvegarde/veeam-depot-immuable"]'),'Le guide immuable doit être lié depuis la sous-rubrique');
