@@ -21,6 +21,8 @@ try {
   const { networkTopics, subnetExample, cidrExamples } = await server.ssrLoadModule('/src/data/networkAddressing.js');
   const { devopsTopics, devopsPipeline } = await server.ssrLoadModule('/src/data/devops.js');
   const { fsmoRoles } = await server.ssrLoadModule('/src/data/fsmo.js');
+  const { sauvegardeSources, sauvegardeTopics } = await server.ssrLoadModule('/src/data/sauvegarde.js');
+  Object.assign(sources,sauvegardeSources);
   assert.equal(fsmoRoles.length,5);
   assert.equal(new Set(fsmoRoles.map(role => role.key)).size,5);
   assert.equal(fsmoRoles.filter(role => role.scope === 'Forêt').length,2);
@@ -38,6 +40,8 @@ try {
   evidence.sources.push(...microsoft365Evidence.sources);
   const classicEvidence=JSON.parse(await readFile(new URL('../docs/devops-classic-sources-audit.json',import.meta.url),'utf8'));
   evidence.sources.push(...classicEvidence.sources);
+  const sauvegardeEvidence=JSON.parse(await readFile(new URL('../docs/veeam-sources-audit.json',import.meta.url),'utf8'));
+  evidence.sources.push(...sauvegardeEvidence.sources);
   const evidenceById=Object.fromEntries(evidence.sources.map(source => [source.id,source]));
   let technologyCount=0, flowCount=0;
   const usedIds=new Set();
@@ -49,6 +53,7 @@ try {
       const url=new URL(source.url);
       if (devopsClassicSources[id]) assert.ok(['docs.github.com','docs.gitlab.com','www.jenkins.io','docs.docker.com','kubernetes.io','developer.hashicorp.com','docs.ansible.com','prometheus.io','grafana.com'].includes(url.hostname));
       else if (broadcomSources[id]) assert.ok(['www.broadcom.com','knowledge.broadcom.com'].includes(url.hostname));
+      else if (sauvegardeSources[id]) assert.ok(['helpcenter.veeam.com','learn.microsoft.com'].includes(url.hostname));
       else { assert.equal(url.hostname,'learn.microsoft.com'); assert.ok(url.pathname.startsWith('/fr-fr/')); }
       assert.ok(evidenceById[id]?.ok,`Source retrieval failed: ${id}`);
       assert.equal(source.url,evidenceById[id].url);
@@ -74,6 +79,10 @@ try {
   assert.equal(devopsPipeline.length,8);
   assert.equal(new Set(devopsPipeline.map(step=>step.id)).size,8);
   for(const step of devopsPipeline) assert.ok(step.input && step.check && step.output);
+  assert.equal(sauvegardeTopics.length,8);
+  assert.equal(new Set(sauvegardeTopics.map(topic=>topic.id)).size,8);
+  for(const topic of sauvegardeTopics) {verify(topic.sourceIds,topic.title);assert.equal(topic.points.length,4);assert.ok(topic.example.length>50);}
+  verify(Object.keys(sauvegardeSources),'Rubrique Sauvegarde');
   const ipNumber=ip=>ip.split('.').reduce((value,octet)=>value*256+Number(octet),0);
   assert.equal(subnetExample.length,4);
   for (const [index,row] of subnetExample.entries()) {
@@ -112,12 +121,12 @@ try {
       const href=value.replaceAll('&amp;','&');
       const host=new URL(href).hostname;
       const isClassicSource=Object.values(devopsClassicSources).some(source=>source.url===href);
-      assert.ok(host === 'learn.microsoft.com' || (path.startsWith('/virtualisation') && ['www.broadcom.com','knowledge.broadcom.com'].includes(host)) || ((path.startsWith('/devops-classique') || path==='/' || path==='/guides') && isClassicSource),`External technical source on ${path}`);
+      assert.ok(host === 'learn.microsoft.com' || (path.startsWith('/virtualisation') && ['www.broadcom.com','knowledge.broadcom.com'].includes(host)) || ((path.startsWith('/devops-classique') || path==='/' || path==='/guides') && isClassicSource) || (path.startsWith('/sauvegarde') && host==='helpcenter.veeam.com'),`External technical source on ${path}`);
       assert.ok(collectedUrls.has(href),`Displayed reference was not retrieved: ${href}`);
     }
   }
   assert.equal(technologyCount,146);
   assert.equal(flowCount,87);
-  assert.equal(articles.length,24);
+  assert.equal(articles.length,27);
   console.log(`OK sources : ${technologyCount} technologies, ${flowCount} relations, ${articles.length} articles ; ${usedIds.size} références traçables ; 12 thèmes réseau, sous-réseaux et CIDR vérifiés ; Microsoft 365 et VMware validés.`);
 } finally { await server.close(); }

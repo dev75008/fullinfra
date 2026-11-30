@@ -63,7 +63,7 @@ try {
   }
   await click(document.querySelector('.header-cta'));
   assert.match(document.title,/Tous les guides/,'Catalogue title must describe the page');
-  assert.equal(document.querySelectorAll('.article-card').length,24);
+  assert.equal(document.querySelectorAll('.article-card').length,27);
   assert.ok(document.querySelector('a[href="/azure/microsoft-foundry-agents-ia"]'),'Le guide Foundry doit être accessible dans le catalogue');
   await click(document.querySelectorAll('.filter-tabs button')[1]);
   assert.equal(document.querySelectorAll('.article-card').length,4);
@@ -74,7 +74,7 @@ try {
   });
   assert.equal(document.querySelectorAll('.article-card').length,0,'Search must filter displayed content');
   await click(document.querySelector('.empty-state button'));
-  assert.equal(document.querySelectorAll('.article-card').length,24,'Reset must clear search and category');
+  assert.equal(document.querySelectorAll('.article-card').length,27,'Reset must clear search and category');
   await click(document.querySelector('.article-card'));
   assert.ok(document.querySelector('.prose'));
   assert.ok(!document.title.includes('introuvable'));
@@ -166,7 +166,7 @@ try {
   await searchFor('guide-inexistant-xyz');
   await click(document.querySelector('.empty-state button'));
   assert.equal(document.querySelector('#guide-search').value,'');
-  assert.equal(document.querySelectorAll('.article-card').length,24);
+  assert.equal(document.querySelectorAll('.article-card').length,27);
   await searchFor('Foundry');
   assert.equal(document.querySelectorAll('.article-card').length,1,'Foundry doit être trouvable par la recherche du catalogue');
   await click(document.querySelector('.article-card'));
@@ -211,6 +211,18 @@ try {
   assert.ok(document.querySelector('.prose a[href*="docs.gitlab.com"]'));
   assert.equal(document.querySelector('link[rel="canonical"]').href,'https://fullinfra.duckdns.org/devops-classique/pipeline-independant-du-cloud/');
   console.log('OK DevOps classique : cinq piliers, huit outils, cycle, cas pratique, métiers, image sans lien et guides sourcés.');
+  await click(document.querySelector('.site-header nav a[href="/sauvegarde"]'));
+  assert.match(document.title,/Sauvegarde/);
+  assert.equal(document.querySelectorAll('#sauvegarde-details article').length,8,'Huit domaines attendus');
+  assert.equal(document.querySelectorAll('#sauvegarde-immutable article').length,2,'Deux fiches pour la sous-rubrique immuable');
+  assert.ok(document.querySelector('#sauvegarde-immutable a[href="/sauvegarde/veeam-depot-immuable"]'),'Le guide immuable doit être lié depuis la sous-rubrique');
+  assert.equal(document.querySelectorAll('.article-card').length,3);
+  assert.ok(document.querySelector('#sauvegarde-details .learn-source-links a[href*="helpcenter.veeam.com"]'),'Les sources Veeam doivent être affichées');
+  await click(document.querySelector('a.article-card[href*="veeam-depot-immuable"]'));
+  assert.match(document.querySelector('.prose h2').textContent,/immuabilité/i);
+  assert.ok(document.querySelector('.prose a[href*="helpcenter.veeam.com"]'));
+  await click(document.querySelector('.site-header nav a[href="/sauvegarde"]'));
+  console.log('OK Sauvegarde : huit domaines, sous-rubrique sauvegarde immuable, trois guides et sources Veeam.');
 
   const {testGroups}=await import('./fixtures/ai-catalog.mjs');
   const {sealCatalog}=await import('../src/ai-vault.mjs');

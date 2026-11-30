@@ -1,0 +1,98 @@
+{
+  "recordedAt": "2026-12-01T00:00:00.000Z",
+  "method": "HTTPS GET direct (text/html), corps UTF-8 haché en SHA-256",
+  "scope": "Documentation officielle Veeam (helpcenter.veeam.com) et Microsoft Learn fr-fr pour la rubrique Sauvegarde",
+  "sources": [
+    {
+      "id": "veeam-immutability",
+      "url": "https://helpcenter.veeam.com/docs/backup/vsphere/immutability.html",
+      "title": "Immutabilité des fichiers de sauvegarde (Veeam)",
+      "pageTitle": "Immutability for Backup Files - Veeam Backup &amp; Replication User Guide",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T23:12:34.654Z",
+      "bytes": 1307775,
+      "sha256": "9bdb7abfe9c64f8d9fa4594a17561e90cd0e5c4ea73692acfac5129d80356d13",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "veeam-immutability.html"
+    },
+    {
+      "id": "veeam-repository",
+      "url": "https://helpcenter.veeam.com/docs/backup/vsphere/backup_repository.html",
+      "title": "Dépôts de sauvegarde (Veeam)",
+      "pageTitle": "Backup Repositories - Veeam Backup &amp; Replication User Guide",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T23:12:35.065Z",
+      "bytes": 1311430,
+      "sha256": "d39ad1192a88c40f73f54d6a027847e2fe55a3c487f8783b81a061e2de3c3512",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "veeam-repository.html"
+    },
+    {
+      "id": "veeam-hardened",
+      "url": "https://helpcenter.veeam.com/docs/backup/vsphere/hardened_repository.html",
+      "title": "Dépôt renforcé (Veeam)",
+      "pageTitle": "Hardened Repository - Veeam Backup &amp; Replication User Guide",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T23:12:35.355Z",
+      "bytes": 1308915,
+      "sha256": "3b5f241c18e294a56608296d100eb15ade3c6f5f73665daadfe4980a062ca308",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "veeam-hardened.html"
+    },
+    {
+      "id": "veeam-surebackup",
+      "url": "https://helpcenter.veeam.com/docs/backup/vsphere/surebackup_recovery_verification.html",
+      "title": "SureBackup : vérification des sauvegardes (Veeam)",
+      "pageTitle": "SureBackup - Veeam Backup &amp; Replication User Guide",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T23:12:35.623Z",
+      "bytes": 1306367,
+      "sha256": "6056531607af0cb751171ab0e2edbb0bf4f528d8c3a50d87d3ef96d84c209ca3",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "veeam-surebackup.html"
+    },
+    {
+      "id": "veeam-backup-job",
+      "url": "https://helpcenter.veeam.com/docs/backup/vsphere/backup_job.html",
+      "title": "Créer des tâches de sauvegarde (Veeam)",
+      "pageTitle": "Creating Backup Jobs - Veeam Backup &amp; Replication User Guide",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T23:12:36.002Z",
+      "bytes": 1304853,
+      "sha256": "7ab2b2d1ef897daff47f146b2cd66f5f2abdc47c1bd3f331f07c0c61b6df6c5b",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "veeam-backup-job.html"
+    },
+    {
+      "id": "backup-azure-overview",
+      "url": "https://learn.microsoft.com/fr-fr/azure/backup/backup-overview",
+      "title": "Qu’est-ce que Sauvegarde Azure ?",
+      "pageTitle": "Qu’est-ce qu’Sauvegarde Azure ? - Azure Backup | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T23:12:36.203Z",
+      "bytes": 66150,
+      "sha256": "365429fb1b416c8f2f63825c1f68ee9cb09ab86da74ae55734643ea6775840f2",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "backup-azure-overview.html"
+    },
+    {
+      "id": "backup-azure-vault",
+      "url": "https://learn.microsoft.com/fr-fr/azure/backup/backup-vault-overview",
+      "title": "Présentation des coffres de Sauvegarde Azure",
+      "pageTitle": "Présentation des coffres de Sauvegarde - Azure Backup | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T23:12:36.316Z",
+      "bytes": 57444,
+      "sha256": "13fdb611f4c7c3a4db7713388df75204e982a7b88f299c99f7099f7b43d67a24",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "backup-azure-vault.html"
+    }
+  ]
+}

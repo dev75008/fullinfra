@@ -32,7 +32,7 @@ home.window.close();
 const server=await createServer({server:{middlewareMode:true,hmr:false,ws:false},appType:'custom'});
 try {
   const {routeEntryKeys}=await server.ssrLoadModule('/src/routeContent.jsx');
-  assert.equal(Object.keys(routeEntryKeys).length,7);
+  assert.equal(Object.keys(routeEntryKeys).length,8);
   for(const [route,entry] of Object.entries(routeEntryKeys)) {
     const dom=new JSDOM(await readFile(new URL(`${route}/index.html`,dist),'utf8'));
     const styles=new Set([...dom.window.document.querySelectorAll('link[rel="stylesheet"]')].map(link=>link.getAttribute('href')));

@@ -89,4 +89,7 @@ export const articleReferences = {
   'migration-messagerie-methode':['m365-mail-migration','m365-hybrid-deployment'],
   'acces-conditionnel-signaux':['m365-conditional-access','m365-auth-methods'],
   'agents-azure-pipelines':['devops-agents','devops-windows-agent'],
+  'veeam-depot-immuable':['veeam-immutability','veeam-hardened','veeam-repository'],
+  'veeam-taches-verification':['veeam-backup-job','veeam-surebackup','veeam-repository'],
+  'sauvegarde-azure-coffres':['backup-azure-overview','backup-azure-vault'],
 };

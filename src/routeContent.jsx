@@ -7,6 +7,7 @@ const loaders = {
   'microsoft-365': () => import('./Microsoft365Section'),
   devops: () => import('./DevopsSection'),
   'devops-classique': () => import('./DevopsClassicSection'),
+  sauvegarde: () => import('./SauvegardeSection'),
   'outils-ia': () => import('./AiTools'),
 };
 const loaded = new Map();
@@ -19,6 +20,7 @@ export const routeEntryKeys = {
   'microsoft-365':'src/Microsoft365Section.jsx',
   devops:'src/DevopsSection.jsx',
   'devops-classique':'src/DevopsClassicSection.jsx',
+  sauvegarde:'src/SauvegardeSection.jsx',
   'outils-ia':'src/AiTools.jsx',
 };
 
