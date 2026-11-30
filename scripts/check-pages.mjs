@@ -87,7 +87,7 @@ for(const route of ['/','/windows-server/','/virtualisation/','/azure/','/micros
     for(let attempt=0;attempt<80 && !w.document.getElementById('branche-active-directory')?.open;attempt++) await new Promise(resolve=>setTimeout(resolve,25));
     assert.equal(w.document.getElementById('branche-active-directory')?.open,true,'Cold navigation must load the section and open its anchor');
   }
-  if(route.includes('recherche=')) {assert.equal(w.document.querySelector('#guide-search').value,'Hyper-V');assert.equal(w.document.querySelectorAll('.article-card').length,1);}
+  if(route.includes('recherche=')) {assert.equal(w.document.querySelector('#guide-search').value,'Hyper-V');assert.equal(w.document.querySelectorAll('.article-card').length,3);}
   if(route==='/windows-server/') {
     const branch=w.document.getElementById('branche-active-directory');
     w.document.querySelector('.map-heading button').click();
