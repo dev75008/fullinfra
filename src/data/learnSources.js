@@ -1,6 +1,22 @@
 // Références Microsoft Learn récupérées via le lecteur Jina de la procédure Agent Reach.
 // Traçabilité des captures : docs/learn-sources-audit.json.
 export const learnSources = {
+  "hv-dynamic-memory": {
+    "url": "https://learn.microsoft.com/fr-fr/windows-server/virtualization/hyper-v/dynamic-memory",
+    "title": "Mémoire dynamique pour les machines virtuelles Hyper-V"
+  },
+  "hv-checkpoints": {
+    "url": "https://learn.microsoft.com/fr-fr/windows-server/virtualization/hyper-v/checkpoints",
+    "title": "Utilisation de points de contrôle"
+  },
+  "hv-live-migration": {
+    "url": "https://learn.microsoft.com/fr-fr/windows-server/virtualization/hyper-v/manage/live-migration-overview",
+    "title": "Vue d’ensemble de la migration dynamique"
+  },
+  "hv-replica": {
+    "url": "https://learn.microsoft.com/fr-fr/windows-server/virtualization/hyper-v/replication-overview",
+    "title": "Vue d’ensemble du réplica Hyper-V"
+  },
   "kerberos-spn": {
     "url": "https://learn.microsoft.com/fr-fr/windows/win32/ad/service-principal-names",
     "title": "Noms des principaux de service (SPN)"

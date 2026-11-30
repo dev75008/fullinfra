@@ -307,21 +307,27 @@
       "id": "hv-checkpoints",
       "url": "https://learn.microsoft.com/fr-fr/windows-server/virtualization/hyper-v/checkpoints",
       "title": "Utilisation de points de contrôle",
+      "pageTitle": "Utilisation de points de contrôle | Microsoft Learn",
       "ok": true,
-      "retrievedAt": "2026-10-19T01:35:57.014724+00:00",
-      "bytes": 14833,
-      "sha256": "dd824b6622e990c6355b501120f73405d88b58c0805819a3fc2731890e385d31",
-      "cacheFile": "hv-checkpoints.md"
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:54:20.547Z",
+      "bytes": 69448,
+      "sha256": "b284e5abe350aedd22e4d26b390914dc0235665fac0bc48cca74aa6893e86054",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "hv-checkpoints.html"
     },
     {
       "id": "hv-replica",
       "url": "https://learn.microsoft.com/fr-fr/windows-server/virtualization/hyper-v/replication-overview",
       "title": "Vue d’ensemble du réplica Hyper-V",
+      "pageTitle": "Vue d’ensemble du réplica Hyper-V | Microsoft Learn",
       "ok": true,
-      "retrievedAt": "2026-10-19T01:36:50.587723+00:00",
-      "bytes": 18436,
-      "sha256": "b25360dfdc7fc3785868e15f043427dcb45da365999b6d663795c431e371b49a",
-      "cacheFile": "hv-replica.md"
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:54:20.628Z",
+      "bytes": 66657,
+      "sha256": "11a0a38e2e23c186bbb340f13bcb6e20fc168efd469d7cd2f47953d513551134",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "hv-replica.html"
     },
     {
       "id": "hv-replica-config",
@@ -1694,6 +1700,32 @@
       "sha256": "80857f312ecfd98c9720d601001216e7951aa7baf152ee63f8f56e40dd6862b0",
       "method": "HTTPS GET (text/html), UTF-8 body",
       "cacheFile": "gpo-processing.html"
+    },
+    {
+      "id": "hv-dynamic-memory",
+      "url": "https://learn.microsoft.com/fr-fr/windows-server/virtualization/hyper-v/dynamic-memory",
+      "title": "Mémoire dynamique pour les machines virtuelles Hyper-V",
+      "pageTitle": "Mémoire dynamique pour les machines virtuelles Hyper-V | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:54:20.513Z",
+      "bytes": 60644,
+      "sha256": "fbc3494c5e7c0214f7715d87fb6f66a73358c153fee7677f9d6216e2d00dbd87",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "hv-dynamic-memory.html"
+    },
+    {
+      "id": "hv-live-migration",
+      "url": "https://learn.microsoft.com/fr-fr/windows-server/virtualization/hyper-v/manage/live-migration-overview",
+      "title": "Vue d’ensemble de la migration dynamique",
+      "pageTitle": "Vue d’ensemble de la migration dynamique | Microsoft Learn",
+      "ok": true,
+      "status": 200,
+      "retrievedAt": "2026-11-30T22:54:20.604Z",
+      "bytes": 50846,
+      "sha256": "accec51c1cbfb2d48287dcd1011789df62b223b0d50412ff9b6214bfb58d3621",
+      "method": "HTTPS GET (text/html), UTF-8 body",
+      "cacheFile": "hv-live-migration.html"
     }
   ]
 }

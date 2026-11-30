@@ -82,4 +82,6 @@ export const articleReferences = {
   'azure-gouvernance':['resource-groups','tags','budgets'],
   'kerberos-tickets-spn':['kerberos','kerberos-spn','w32time','kerberos-delegation'],
   'gpo-ordre-filtrage':['gpo','gpo-processing'],
+  'hyper-v-memoire-dynamique':['hv-dynamic-memory','hv-checkpoints'],
+  'hyper-v-migration-replica':['hv-live-migration','hv-replica'],
 };
