@@ -9,6 +9,7 @@ import Home from './Home';
 import TechnologyIcon from './TechnologyIcon';
 import { categoryIconKeys } from './data/technologyIcons';
 import { getPageMetadata, applyPageMetadata } from './seo';
+import VisitCount from './VisitCount';
 
 function RouteEffects() {
   const { pathname, hash } = useLocation();
@@ -59,7 +60,9 @@ function Header() {
     </nav><Link className="header-cta" to="/guides">Tous les guides <ArrowUpRight size={16} aria-hidden="true"/></Link>
   </div></header>;
 }
-function Footer() { return <footer><div className="container"><div className="footer-main"><div><Logo/><p>Guides pour administrer vos systèmes et services cloud.</p></div><div className="footer-links"><Link to="/guides">Tous les guides</Link><Link to="/">Accueil</Link>{categories.map(c => <Link key={c.slug} to={`/${c.slug}`}>{c.name}</Link>)}<Link to="/outils-ia">Outils IA</Link></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} FullInfra. Construit pour apprendre.</span><span>Windows · Virtualisation · Azure · Microsoft 365 · DevOps · Sauvegarde · Outils IA <span className="status-dot"/></span></div></div></footer>; }
+function Footer() {
+  return <footer><div className="container"><div className="footer-main"><div><Logo/><p>Guides pour administrer vos systèmes et services cloud.</p></div><div className="footer-links"><Link to="/guides">Tous les guides</Link><Link to="/">Accueil</Link>{categories.map(c => <Link key={c.slug} to={`/${c.slug}`}>{c.name}</Link>)}<Link to="/outils-ia">Outils IA</Link></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} FullInfra. Construit pour apprendre.</span><span>Windows · Virtualisation · Azure · Microsoft 365 · DevOps · Sauvegarde · Outils IA<VisitCount/> <span className="status-dot"/></span></div></div></footer>;
+}
 function GuideList({ category }) {
   const [searchParams,setSearchParams] = useSearchParams();
   const query = searchParams.get('recherche') || '';
