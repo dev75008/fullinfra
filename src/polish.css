@@ -132,3 +132,6 @@ button:active,.button:active{filter:brightness(.94)}
 
 /* The extra category fits beside the existing brand without squeezing link labels. */
 @media(min-width:1251px){.site-header nav{gap:14px}.site-header .header-cta{display:none}.header-inner{gap:20px}}
+
+/* Compteur public de visites, injecte cote client apres hydratation. */
+.visit-count{font:11px/1.6 var(--heading);color:#616161;letter-spacing:.4px;white-space:nowrap}
