@@ -6,8 +6,10 @@ import { preloadRouteContent } from './routeContent';
 import './styles.css';
 import './polish.css';
 import { restorePagesPath } from './pagesRouting';
+import { initCloudflareWebAnalytics } from './lib/analytics';
 
 restorePagesPath(import.meta.env.BASE_URL,window.location,window.history,window.sessionStorage);
+initCloudflareWebAnalytics();
 const root=document.getElementById('root');
 const app=<React.StrictMode><BrowserRouter basename={import.meta.env.BASE_URL}><App /></BrowserRouter></React.StrictMode>;
 const relativePath=('/'+window.location.pathname.slice(import.meta.env.BASE_URL.length)).replace(/\/+$/,'') || '/';
