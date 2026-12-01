@@ -36,7 +36,11 @@ jobs:
       - run: node scripts/generate-m365-infographic.mjs --check
       - run: node scripts/generate-devops-classic.mjs --check
       - run: node scripts/generate-azure-architecture.mjs --check
+      # Jeton du beacon Cloudflare Web Analytics. Secret absent : le build passe
+      # sans mesure, aucun script tiers n'est injecté.
       - run: npm run build
+        env:
+          VITE_CF_BEACON_TOKEN: ${{ secrets.CF_BEACON_TOKEN }}
       - run: npm run check:performance
       - run: npm run check:ai
       - run: node scripts/check-pages.mjs
