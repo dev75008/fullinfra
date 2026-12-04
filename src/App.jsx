@@ -104,6 +104,7 @@ function Guides() {
   if (slug === 'devops') sections.splice(0,sections.length,['devops-architecture','Infographie'],['devops-details','Domaines DevOps'],['devops-pipeline','Exemple de pipeline'],['devops-pratique','Mise en pratique']);
   if (slug === 'devops-classique') sections.splice(0,sections.length,['classique-cycle','Cycle DevOps'],['classique-piliers','Cinq piliers'],['classique-outils','Outils'],['classique-exemple','Cas pratique'],['classique-metiers','Métiers'],['classique-flux','Accès et dépendances']);
   if (slug === 'sauvegarde') sections.splice(0,sections.length,['sauvegarde-architecture','Infographie de l’architecture'],['sauvegarde-details','Huit domaines'],['sauvegarde-immutable','Sauvegarde immuable']);
+  if (slug === 'reseau') sections.splice(0,sections.length,['reseau-architecture','Infographie de l’architecture'],['reseau-details','Huit domaines'],['reseau-verification','Vérifier un chemin']);
   return <main className="container listing-page">
     <nav className="breadcrumb" aria-label="Fil d’Ariane"><Link to="/">Accueil</Link><ChevronRight size={14} aria-hidden="true"/><span aria-current="page">{category?.name || 'Tous les guides'}</span></nav>
     <section className={`page-intro ${category?.color || 'green'}`}><span className="icon-box"><TechnologyIcon name={category ? categoryIconKeys[slug] : 'guides'} size={60}/></span><h1>{category?.name || 'Tous les guides'}</h1><p>{category?.description || 'Recherchez un sujet ou choisissez un environnement pour retrouver un guide.'}</p></section>

@@ -22,6 +22,7 @@ try {
   const { devopsTopics, devopsPipeline } = await server.ssrLoadModule('/src/data/devops.js');
   const { fsmoRoles } = await server.ssrLoadModule('/src/data/fsmo.js');
   const { sauvegardeSources, sauvegardeTopics } = await server.ssrLoadModule('/src/data/sauvegarde.js');
+  const { reseauTopics, reseauVerification } = await server.ssrLoadModule('/src/data/reseau.js');
   Object.assign(sources,sauvegardeSources);
   assert.equal(fsmoRoles.length,5);
   assert.equal(new Set(fsmoRoles.map(role => role.key)).size,5);
@@ -83,6 +84,11 @@ try {
   assert.equal(new Set(sauvegardeTopics.map(topic=>topic.id)).size,8);
   for(const topic of sauvegardeTopics) {verify(topic.sourceIds,topic.title);assert.equal(topic.points.length,4);assert.ok(topic.example.length>50);}
   verify(Object.keys(sauvegardeSources),'Rubrique Sauvegarde');
+  assert.equal(reseauTopics.length,8);
+  assert.equal(new Set(reseauTopics.map(topic=>topic.id)).size,8);
+  for(const topic of reseauTopics) {verify(topic.sourceIds,topic.title);assert.equal(topic.points.length,4);assert.ok(topic.example.length>50);}
+  assert.equal(reseauVerification.length,2);
+  for(const topic of reseauVerification) {verify(topic.sourceIds,topic.title);assert.ok(topic.points.length>=3);}
   const ipNumber=ip=>ip.split('.').reduce((value,octet)=>value*256+Number(octet),0);
   assert.equal(subnetExample.length,4);
   for (const [index,row] of subnetExample.entries()) {
@@ -115,7 +121,7 @@ try {
   assert.ok(vmwareFlows.some(row => row[1] === 'vCenter Server' && row[3] === 'TCP 902'));
   assert.ok(vmwareFlows.some(row => row[2] === 'vCenter Server' && row[3] === 'UDP 902'));
   const collectedUrls=new Set(evidence.sources.filter(source => source.ok).map(source => source.url));
-  for (const path of ['/','/guides','/windows-server','/virtualisation','/azure','/microsoft-365','/adressage-reseau','/devops','/devops-classique',...articles.map(article => `/${article.category}/${article.slug}`)]) {
+  for (const path of ['/','/guides','/windows-server','/virtualisation','/reseau','/azure','/microsoft-365','/adressage-reseau','/devops','/devops-classique',...articles.map(article => `/${article.category}/${article.slug}`)]) {
     const html=renderToString(React.createElement(MemoryRouter,{initialEntries:[path]},React.createElement(App)));
     for (const [,value] of html.matchAll(/href="(https?:[^\"]+)"/g)) {
       const href=value.replaceAll('&amp;','&');
@@ -127,6 +133,6 @@ try {
   }
   assert.equal(technologyCount,146);
   assert.equal(flowCount,87);
-  assert.equal(articles.length,27);
+  assert.equal(articles.length,29);
   console.log(`OK sources : ${technologyCount} technologies, ${flowCount} relations, ${articles.length} articles ; ${usedIds.size} références traçables ; 12 thèmes réseau, sous-réseaux et CIDR vérifiés ; Microsoft 365 et VMware validés.`);
 } finally { await server.close(); }

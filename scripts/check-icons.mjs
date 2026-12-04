@@ -10,6 +10,9 @@ try {
   const { networkTopics }=await server.ssrLoadModule('/src/data/networkAddressing.js');
   assert.ok(availableTechnologyIcons.has(categoryIconKeys['adressage-reseau']));
   for(const topic of networkTopics) assert.ok(availableTechnologyIcons.has(topic.icon),`Missing network icon: ${topic.id}`);
+  const { reseauTopics, reseauVerification }=await server.ssrLoadModule('/src/data/reseau.js');
+  assert.ok(availableTechnologyIcons.has(categoryIconKeys.reseau));
+  for(const topic of [...reseauTopics,...reseauVerification]) assert.ok(availableTechnologyIcons.has(topic.icon),`Missing réseau icon: ${topic.id}`);
   const { devopsTopics }=await server.ssrLoadModule('/src/data/devops.js');
   assert.ok(availableTechnologyIcons.has(categoryIconKeys.devops));
   for(const topic of devopsTopics) assert.ok(availableTechnologyIcons.has(topic.icon),`Missing DevOps icon: ${topic.id}`);

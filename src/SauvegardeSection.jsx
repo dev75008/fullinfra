@@ -4,6 +4,7 @@ import TechnologyIcon from './TechnologyIcon';
 import SourceLinks from './SourceLinks';
 import SauvegardeArchitecture from './SauvegardeArchitecture';
 import { sauvegardeTopics } from './data/sauvegarde';
+import './network-addressing.css';
 
 export default function SauvegardeSection() {
   const immuable = sauvegardeTopics.filter(topic => ['depot-renforce', 'immutabilite'].includes(topic.id));

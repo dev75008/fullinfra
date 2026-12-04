@@ -63,7 +63,7 @@ try {
   }
   await click(document.querySelector('.header-cta'));
   assert.match(document.title,/Tous les guides/,'Catalogue title must describe the page');
-  assert.equal(document.querySelectorAll('.article-card').length,27);
+  assert.equal(document.querySelectorAll('.article-card').length,29);
   assert.ok(document.querySelector('a[href="/azure/microsoft-foundry-agents-ia"]'),'Le guide Foundry doit être accessible dans le catalogue');
   await click(document.querySelectorAll('.filter-tabs button')[1]);
   assert.equal(document.querySelectorAll('.article-card').length,4);
@@ -74,7 +74,7 @@ try {
   });
   assert.equal(document.querySelectorAll('.article-card').length,0,'Search must filter displayed content');
   await click(document.querySelector('.empty-state button'));
-  assert.equal(document.querySelectorAll('.article-card').length,27,'Reset must clear search and category');
+  assert.equal(document.querySelectorAll('.article-card').length,29,'Reset must clear search and category');
   await click(document.querySelector('.article-card'));
   assert.ok(document.querySelector('.prose'));
   assert.ok(!document.title.includes('introuvable'));
@@ -166,7 +166,7 @@ try {
   await searchFor('guide-inexistant-xyz');
   await click(document.querySelector('.empty-state button'));
   assert.equal(document.querySelector('#guide-search').value,'');
-  assert.equal(document.querySelectorAll('.article-card').length,27);
+  assert.equal(document.querySelectorAll('.article-card').length,29);
   await searchFor('Foundry');
   assert.equal(document.querySelectorAll('.article-card').length,1,'Foundry doit être trouvable par la recherche du catalogue');
   await click(document.querySelector('.article-card'));
@@ -230,6 +230,25 @@ try {
   assert.ok(document.querySelector('.prose a[href*="helpcenter.veeam.com"]'));
   await click(document.querySelector('.site-header nav a[href="/sauvegarde"]'));
   console.log('OK Sauvegarde : huit domaines, sous-rubrique sauvegarde immuable, trois guides et sources Veeam.');
+  await click(document.querySelector('.site-header nav a[href="/reseau"]'));
+  assert.match(document.title,/Réseau/);
+  const reseauImage=document.querySelector('#reseau-architecture img');
+  assert.ok(reseauImage,'Infographie Réseau attendue');
+  assert.equal(reseauImage.getAttribute('width'),'2400');
+  assert.equal(reseauImage.getAttribute('height'),'1800');
+  assert.equal(reseauImage.closest('a,button,[role="button"]'),null);
+  assert.ok(document.querySelector('#reseau-architecture .infographic-transcript'));
+  assert.ok(document.querySelector('.section-navigation a[href="#reseau-architecture"]'));
+  assert.equal(document.querySelectorAll('#reseau-details article').length,8,'Huit domaines réseau attendus');
+  assert.equal(document.querySelectorAll('#reseau-verification article').length,2,'Deux fiches de vérification attendues');
+  assert.equal(document.querySelectorAll('.article-card').length,2);
+  assert.ok(document.querySelector('#reseau-details .learn-source-links a[href*="learn.microsoft.com"]'),'Les sources Microsoft Learn doivent être affichées');
+  for(const link of document.querySelectorAll('.section-navigation a')) assert.ok(document.getElementById(link.hash.slice(1)));
+  await click(document.querySelector('a.article-card[href*="verifier-chemin-reseau"]'));
+  assert.match(document.querySelector('.prose h2').textContent,/interface/i);
+  assert.ok(document.querySelector('.prose a[href*="learn.microsoft.com"]'));
+  await click(document.querySelector('.site-header nav a[href="/reseau"]'));
+  console.log('OK Réseau : huit domaines, sous-rubrique de vérification, deux guides et sources Microsoft Learn.');
 
   const {testGroups}=await import('./fixtures/ai-catalog.mjs');
   const {sealCatalog}=await import('../src/ai-vault.mjs');

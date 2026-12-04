@@ -92,4 +92,6 @@ export const articleReferences = {
   'veeam-depot-immuable':['veeam-immutability','veeam-hardened','veeam-repository','veeam-321-rule'],
   'veeam-taches-verification':['veeam-backup-job','veeam-surebackup','veeam-repository'],
   'sauvegarde-azure-coffres':['backup-azure-overview','backup-azure-vault'],
+  'verifier-chemin-reseau':['ip-commands','ports','ip-subnets'],
+  'segmentation-azure-nsg':['nsg','vnet','ip-planning'],
 };
